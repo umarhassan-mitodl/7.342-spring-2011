@@ -2,8 +2,6 @@
 content_type: page
 description: This section provides the schedule of lecture topics along with summaries
   of each lecture.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection
@@ -35,7 +33,7 @@ LECTURE SUMMARIES
 Introduction of instructor and students and course overview
 {{< tdclose >}}
 {{< tdopen >}}
-{{< anchor "Let_s_get_to_know" >}}{{< /anchor >}}Let's get to know each other and discuss what is expected for this course. We will discuss some general strategies about how to read a research article. We will also discuss how to conduct literature searches on [PubMed](http://www.ncbi.nlm.nih.gov/sites/entrez). Lastly, the instructor will introduce the basics of mitochondrial function, mitochondrial DNA, and reactive oxygen species.
+{{< anchor "Let_s_get_to_know" >}}{{< /anchor >}}Let's get to know each other and discuss what is expected for this course. We will discuss some general strategies about how to read a research article. We will also discuss how to conduct literature searches on {{% resource_link "e935ee64-b80d-43cb-9f42-49032d321ebb" "PubMed" %}}. Lastly, the instructor will introduce the basics of mitochondrial function, mitochondrial DNA, and reactive oxygen species.
 {{< tdclose >}}
 
 {{< trclose >}}
@@ -152,12 +150,12 @@ Determination of nuclear encoded genes that contribute to mitochondrial disorder
 11
 {{< tdclose >}}
 {{< tdopen >}}
-Field trip to the [Laboratory of Vamsi Mootha at Massachusetts General Hospital](http://mootha.med.harvard.edu/)
+Field trip to the {{% resource_link "8746a535-770e-4168-b861-ab07b0f4e713" "Laboratory of Vamsi Mootha at Massachusetts General Hospital" %}}
 {{< tdclose >}}
 {{< tdopen >}}
 
 
-{{< anchor "Dr._Vamsi_Mootha" >}}{{< /anchor >}}Dr. Vamsi Mootha is an Associate Professor of Systems Biology and of Medicine at Harvard Medical School. His lab is based at both the Center for Human Genetic Research at Massachusetts General Hospital and at the [Broad Institute](http://www.broadinstitute.org/). He investigates numerous aspects of mitochondrial function and how they affect human diseases. The Mootha lab combines biochemistry, genomics, and computational techniques to investigate mitochondria. We will meet with Dr. Mootha and several of his lab members. We will learn about some of the projects that are being carried out in the lab and learn about the methods they use to conduct their research.
+{{< anchor "Dr._Vamsi_Mootha" >}}{{< /anchor >}}Dr. Vamsi Mootha is an Associate Professor of Systems Biology and of Medicine at Harvard Medical School. His lab is based at both the Center for Human Genetic Research at Massachusetts General Hospital and at the {{% resource_link "72b00f6a-71cf-4528-a61d-2e350485be22" "Broad Institute" %}}. He investigates numerous aspects of mitochondrial function and how they affect human diseases. The Mootha lab combines biochemistry, genomics, and computational techniques to investigate mitochondria. We will meet with Dr. Mootha and several of his lab members. We will learn about some of the projects that are being carried out in the lab and learn about the methods they use to conduct their research.
 
 
 {{< tdclose >}}
